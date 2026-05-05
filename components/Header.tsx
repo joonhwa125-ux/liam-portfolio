@@ -14,9 +14,9 @@ export function Header() {
         <Link
           href="/"
           className="font-medium tracking-tight text-[var(--color-fg)] hover:opacity-80"
-          aria-label={`${site.name} 홈으로 이동`}
+          aria-label={`${site.name} 포트폴리오 홈으로 이동`}
         >
-          {site.name}
+          {site.name} 포트폴리오
           <span className="sr-only" lang="en">
             {" "}
             ({site.nameEn})

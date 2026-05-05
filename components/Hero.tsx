@@ -17,14 +17,10 @@ export function Hero() {
 
         <h1
           id="hero-heading"
+          lang="en"
           className="text-4xl font-semibold tracking-tight text-[var(--color-fg)] sm:text-5xl"
         >
-          {site.name}
-          <span lang="en">&apos;s portfolio</span>
-          <span className="sr-only" lang="en">
-            {" "}
-            ({site.nameEn})
-          </span>
+          Who is Liam?
         </h1>
 
         <p className="mt-3 text-lg text-[var(--color-fg-muted)]">
