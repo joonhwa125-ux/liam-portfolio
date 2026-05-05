@@ -6,7 +6,7 @@ export const site = {
   taglineEn: "I build tools for developers.",
   description:
     "리암(Liam)의 포트폴리오 — 개발자 도구와 인프라 유틸리티를 만드는 빌더입니다.",
-  url: "https://liam-portfolio.vercel.app",
+  url: "https://liam-portfolio-nine.vercel.app",
   social: {
     github: "https://github.com/joonhwa125-ux",
     githubHandle: "@joonhwa125-ux",
