@@ -6,7 +6,7 @@ export function Hero() {
       aria-labelledby="hero-heading"
       className="border-b border-[var(--color-border)]"
     >
-      <div className="mx-auto max-w-3xl px-6 py-24 sm:py-32">
+      <div className="mx-auto max-w-3xl px-6 pt-8 pb-24 sm:pt-10 sm:pb-32">
         <p className="mb-6 inline-flex items-center gap-2 rounded-full border border-[var(--color-border)] px-3 py-1 text-xs font-medium text-[var(--color-fg-muted)]">
           <span
             aria-hidden="true"
@@ -20,6 +20,7 @@ export function Hero() {
           className="text-4xl font-semibold tracking-tight text-[var(--color-fg)] sm:text-5xl"
         >
           {site.name}
+          <span lang="en">&apos;s portfolio</span>
           <span className="sr-only" lang="en">
             {" "}
             ({site.nameEn})
