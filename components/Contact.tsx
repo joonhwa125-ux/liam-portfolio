@@ -35,8 +35,11 @@ export function Contact() {
                 <GitHubIcon />
               </span>
               <span>GitHub</span>
-              <span className="font-mono text-sm text-[var(--color-fg-muted)]">
-                @username
+              <span
+                className="font-mono text-sm text-[var(--color-fg-muted)]"
+                lang="en"
+              >
+                {site.social.githubHandle}
               </span>
               <span className="sr-only"> (새 창에서 열림)</span>
             </a>
